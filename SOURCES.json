@@ -1,0 +1,36 @@
+{
+  "封装版本": "1.0.5",
+  "说明": "封装源代码随本源码包提供；上游程序保留原许可证。下列归档来自官方仓库的固定版本或提交。",
+  "binary_source": "https://github.com/clash-verge-rev/clash-verge-rev/tree/v2.5.10",
+  "sources": [
+    {
+      "component": "clash",
+      "file": "Clash-Verge-Rev-2.5.10.tar.gz",
+      "url": "https://codeload.github.com/clash-verge-rev/clash-verge-rev/tar.gz/refs/tags/v2.5.10",
+      "size": 15310280,
+      "sha256": "4a9952abd443548ba0ba1de0acd2aedfed0ed0f9c71f7da43f3c0603acb28bba"
+    },
+    {
+      "component": "mihomo",
+      "file": "mihomo-1.19.34.tar.gz",
+      "url": "https://codeload.github.com/MetaCubeX/mihomo/tar.gz/refs/tags/v1.19.34",
+      "size": 1299232,
+      "sha256": "e3284a44f1052f1c454c90d418faa244516c2470bf232b455ea18fc4f5fa6028"
+    },
+    {
+      "component": "clash-mihomo",
+      "file": "mihomo-3f27ef39f8c9.tar.gz",
+      "url": "https://codeload.github.com/MetaCubeX/mihomo/tar.gz/3f27ef39f8c96bbfbc8b0b9bb10f5c9ef60149d8",
+      "size": 1283313,
+      "sha256": "ecda5f8c8a8a1d60bc088c2640c85d92c8f002c0686234a26bdf671735afe216"
+    },
+    {
+      "component": "clash-mihomo-alpha",
+      "file": "mihomo-69c16319b12d.tar.gz",
+      "url": "https://codeload.github.com/MetaCubeX/mihomo/tar.gz/69c16319b12d10ec1ed05eefca3a482357f5ffbb",
+      "size": 1283811,
+      "sha256": "994ed0f03036a920584a11f191873748079290ade3ffee7e62bc60582b4e83bc"
+    }
+  ],
+  "说明_内核": "随客户端发行包的内核未经本项目修改；来源版本/提交结合官方发行记录和 Go 构建信息记录。上游构建信息中的 dirty 标记保留，不能视为本项目修改或逐字节可复现构建承诺。"
+}
