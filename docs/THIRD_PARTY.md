@@ -28,6 +28,6 @@ NAS 的图形环境和网页桌面依赖来自安装者已配置的 Debian 软�
 
 ## 本版源码附件
 
-[对应源码压缩包](https://github.com/CyberShadowX/Clash-Verge-For-FNOS/releases/download/v1.0.6/Clash-Verge-For-FNOS-1.0.6-corresponding-source.tar.gz) 包含 `wrapper/` 封装源码和 `upstream/` 固定源码归档；[来源清单](../SOURCES.json) 记录各归档来源、字节数与 SHA-256。压缩包内含上游的构建脚本、依赖清单和许可，封装构建方法见 [BUILD.md](BUILD.md)。这是来源可核对的发布材料，不承诺第三方现成发行包可逐字节复现。
+[对应源码压缩包](https://github.com/CyberShadowX/Clash-Verge-For-FNOS/releases/download/v1.0.7/Clash-Verge-For-FNOS-1.0.7-corresponding-source.tar.gz) 包含 `wrapper/` 封装源码和 `upstream/` 固定源码归档；[来源清单](../SOURCES.json) 记录各归档来源、字节数与 SHA-256。压缩包内含上游的构建脚本、依赖清单和许可，封装构建方法见 [BUILD.md](BUILD.md)。这是来源可核对的发布材料，不承诺第三方现成发行包可逐字节复现。
 
 Clash Verge Rev 随附两个 Mihomo 内核。来源清单保留它们各自的源码提交；它们与 NAS 网络接管使用的独立 Mihomo 组件分别记录。
